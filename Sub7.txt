@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d3o03cukaajh88.cloudfront.net#@VPsave
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#@meliproxyy
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @BigSmoke_Config
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @canfingV2rayNG
@@ -503,3 +502,4 @@ vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@leviko-tr8585.shopingggg.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&type=tcp&security=none&headerType=http#@VPsave
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?flow=&type=tcp&headerType=http&host=play.googleapis.com&path=&security=none#🇹🇷@NOFILTERING2
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#🇹🇷242794 | ⚡️Telegram = t.me/SOSkeyNET
+vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#YFZ 700 @Outline_Vpn
