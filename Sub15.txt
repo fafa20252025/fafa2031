@@ -3,6 +3,9 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?encryption=none&type=tcp&security=reality&headerType=none&host=/?--GHOFLSHCAN--GHOFLSHCAN--GHOFLSHCAN--GHOFLSHCAN--&sni=www.asus.com&fp=chrome&insecure=1&allowInsecure=1&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&sid=158e0d07275f5969&flow=xtls-rprx-vision#@V2rayNPVTConfig
+vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.asus.com&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&sid=158e0d07275f5969#@IRAN_V2RAY1
+vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#@ICV2RAY
 vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#@MigMigVPNSHOP
 vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#@NexGozar | 9
 vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#@bored_vpn
@@ -500,6 +503,3 @@ vmess://5c040f1d-45db-43bd-8d46-e4950e433735@23.162.152.28:1270?encryption=auto&
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@31.56.102.15:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲98@oneclickvpnkeys
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@31.56.102.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲92@oneclickvpnkeys
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@31.77.117.17:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#⛳96@oneclickvpnkeys
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@31.77.118.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲13@oneclickvpnkeys
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.107.226.154:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲64@oneclickvpnkeys
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.109.228.143:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#⛳74@oneclickvpnkeys
