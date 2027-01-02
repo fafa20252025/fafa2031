@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2, http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@ConfigV2RayNG
 vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2, http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@proxy_online_net
 vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2, http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@v2ray_configs_pools
 vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@usir.vgs.net.tr:443?mode=auto&path=/requestdatasources&security=tls&alpn=h2,+http/1.1&encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=usir.vgs.net.tr&fp=chrome&type=xhttp&allowInsecure=0&sni=digikala.vgs.net.tr#@proxy_online_net
@@ -503,3 +502,4 @@ vless://dee0d886-d1a2-4f91-92c3-87da8b5c100b@65.9.95.124:443?path=/&security=tls
 vless://df0680ca-e43c-498d-ed86-8e196eedd012ijnqibqygqo98710@138.199.175.204:8880?type=grpc&mode=gun&security=none#&v2ray_cartel+join+sho
 vless://df0680ca-e43c-498d-ed86-8e196eedd012ijnqibqygqo98710@138.199.175.204:8880?type=grpc&mode=gun&security=none#@filembad
 vless://df0680ca-e43c-498d-ed86-8e196eedd012ijnqibqygqo98710@138.199.175.204:8880?type=grpc&mode=gun&security=none#[31061] - Telegram : @V2All
+vless://df0680ca-e43c-498d-ed86-8e196eedd012ijnqibqygqo98710@138.199.175.204:8880?type=grpc&mode=gun&security=none#🔵@chillguy_vpn

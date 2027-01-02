@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-ss://YWVzLTI1Ni1nY206cFgwdWhVM1pqVWNMV1lzMFZlejU1Qk8zSm9RclJsTA@172.238.244.13:17000#@daredevill_404
 ss://YWVzLTI1Ni1nY206cmtOcVU2VTNUU2Jxc0VUODErWFh6Mm9tTEpyUEVTdHBack80K3dhTW4yYz0=@169.58.46.72:8388#🇫🇷01 | ⚡Telegram = t.me/ex_proxies
 ss://YWVzLTI1Ni1nY206cmtOcVU2VTNUU2Jxc0VUODErWFh6Mm9tTEpyUEVTdHBack80K3dhTW4yYz0=@169.58.46.72:8388#🇫🇷02 | ⚡Telegram = t.me/ex_proxies
 ss://YWVzLTI1Ni1nY206cmtOcVU2VTNUU2Jxc0VUODErWFh6Mm9tTEpyUEVTdHBack80K3dhTW4yYz0=@169.58.46.72:8388#🇫🇷04 | ⚡Telegram = t.me/ex_proxies
@@ -503,3 +502,4 @@ vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?encrypt
 vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws12-4383.ir-learn.com#@V2ray_confiig
 vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&fp=chrome&type=tcp&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#@fastkanfig
 vless://11beaf11-726d-4c11-8ce9-27308c1c608c@157.173.127.225:443?security=reality&encryption=none&pbk=v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8&headerType=none&fp=chrome&type=tcp&sni=analytics.google.com&sid=eab26c4a32#@CUSTOMVPNSERVER
+vless://11beaf11-726d-4c11-8ce9-27308c1c608c@157.173.127.225:443?security=reality&encryption=none&pbk=v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8&headerType=none&fp=chrome&type=tcp&sni=analytics.google.com&sid=eab26c4a32#@V2rayNPVTConfig
